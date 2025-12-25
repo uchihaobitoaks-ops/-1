@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MixGame — Игры</title>
+  <link rel="stylesheet" href="1.css" />
+</head>
+<body>
+ 
+  <header class="header">
+    <div class="header-container">
+      <div class="logo">MixGame</div>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="games.html" class="active">Игры</a>
+        <a href="support.html">Поддержка</a>
+        <a href="about.html">О нас</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <h1>🎮 Выберите игру для пополнения</h1>
+    <div class="games-grid">
+      <!-- Steam -->
+      <div class="game-item" id="steam">
+        <img src="steam.webp" alt="Steam" class="game-icon" />
+        <div class="game-prices">
+          <span>200 ₽</span>
+          <span>500 ₽</span>
+          <span>1000 ₽</span>
+        </div>
+      </div>
+
+      <!-- PUBG Mobile -->
+      <div class="game-item" id="pubg-mobile">
+        <img src="pubg-mobile.webp" alt="PUBG Mobile" class="game-icon" />
+        <div class="game-prices">
+          <span>300 UC</span>
+          <span>800 UC</span>
+          <span>1500 UC</span>
+        </div>
+      </div>
+
+      <!-- Fortnite -->
+      <div class="game-item" id="fortnite">
+        <img src="фортнайт.webp" alt="Fortnite" class="game-icon" />
+        <div class="game-prices">
+          <span>600 VB</span>
+          <span>1300 VB</span>
+          <span>2800 VB</span>
+        </div>
+      </div>
+
+      <!-- Standoff 2 (оставлен как есть) -->
+      <div class="game-item" id="standoff2">
+        <img src="standoff2.webp" alt="Standoff 2" class="game-icon" />
+        <div class="game-prices">
+          <span>200 ₽</span>
+          <span>500 ₽</span>
+          <span>1000 ₽</span>
+        </div>
+      </div>
+
+      <!-- Clash Royale -->
+      <div class="game-item" id="clash-royale">
+        <img src="clash_royale.webp" alt="Clash Royale" class="game-icon" />
+        <div class="game-prices">
+          <span>120 ₽</span>
+          <span>300 ₽</span>
+          <span>700 ₽</span>
+        </div>
+      </div>
+
+      <!-- Brawl Stars -->
+      <div class="game-item" id="brawl-stars">
+        <img src="brawal_stars.webp" alt="Brawl Stars" class="game-icon" />
+        <div class="game-prices">
+          <span>100 G</span>
+          <span>500 G</span>
+          <span>1000 G</span>
+        </div>
+      </div>
+
+      <!-- Genshin Impact -->
+      <div class="game-item" id="genshin">
+        <img src="genshin.webp" alt="Genshin Impact" class="game-icon" />
+        <div class="game-prices">
+          <span>60 р</span>
+          <span>800 р</span>
+          <span>2000 р</span>
+        </div>
+      </div>
+
+      <!-- Roblox -->
+      <div class="game-item" id="roblox">
+        <img src="roblox.webp" alt="Roblox" class="game-icon" />
+        <div class="game-prices">
+          <span>400 R$</span>
+          <span>800 R$</span>
+          <span>1700 R$</span>
+        </div>
+      </div>
+
+      <!-- Minecraft -->
+      <div class="game-item" id="minecraft">
+        <img src="minecraft.webp" alt="Minecraft" class="game-icon" />
+        <div class="game-prices">
+          <span>1000 ₽</span>
+          <span>2000 ₽</span>
+          <span>Полная</span>
+        </div>
+      </div>
+
+      <!-- World of Tanks -->
+      <div class="game-item" id="wot">
+        <img src="wot.webp" alt="World of Tanks" class="game-icon" />
+        <div class="game-prices">
+          <span>300 ₽</span>
+          <span>800 ₽</span>
+          <span>1500 ₽</span>
+        </div>
+      </div>
+
+      <!-- EA Sports FC (FIFA) -->
+      <div class="game-item" id="fifa">
+        <img src="fifa.webp" alt="EA Sports FC" class="game-icon" />
+        <div class="game-prices">
+          <span>500 FP</span>
+          <span>1100 FP</span>
+          <span>2400 FP</span>
+        </div>
+      </div>
+
+      <!-- Call of Duty: Mobile -->
+      <div class="game-item" id="codm">
+        <img src="codm.webp" alt="Call of Duty Mobile" class="game-icon" />
+        <div class="game-prices">
+          <span>300 CP</span>
+          <span>700 CP</span>
+          <span>1600 CP</span>
+        </div>
+      </div>
+
+      <!-- Valorant -->
+      <div class="game-item" id="valorant">
+        <img src="valorant.webp" alt="Valorant" class="game-icon" />
+        <div class="game-prices">
+          <span>475 VP</span>
+          <span>1000 VP</span>
+          <span>2150 VP</span>
+        </div>
+      </div>
+
+      <!-- League of Legends -->
+      <div class="game-item" id="lol">
+        <img src="lol.webp" alt="League of Legends" class="game-icon" />
+        <div class="game-prices">
+          <span>1380 RP</span>
+          <span>2800 RP</span>
+          <span>5000 RP</span>
+        </div>
+      </div>
+
+      <!-- Dota 2 -->
+      <div class="game-item" id="dota2">
+        <img src="дота2.webp" alt="DOTA 2" class="game-icon" />
+        <div class="game-prices">
+          <span>200 ₽</span>
+          <span>500 ₽</span>
+          <span>1000 ₽</span>
+        </div>
+      </div>
+
+      <!-- Apex Legends -->
+      <div class="game-item" id="apex">
+        <img src="apex.webp" alt="Apex Legends" class="game-icon" />
+        <div class="game-prices">
+          <span>500 AC</span>
+          <span>1100 AC</span>
+          <span>2350 AC</span>
+        </div>
+      </div>
+
+      <!-- World of Warcraft -->
+      <div class="game-item" id="wow">
+        <img src="wowk.webp" alt="World of Warcraft" class="game-icon" />
+        <div class="game-prices">
+          <span>30 дней</span>
+          <span>90 дней</span>
+          <span>180 дней</span>
+        </div>
+      </div>
+
+      <!-- Counter-Strike 2 -->
+      <div class="game-item" id="cs2">
+        <img src="cs2.webp" alt="Counter-Strike 2" class="game-icon" />
+        <div class="game-prices">
+          <span>200 ₽</span>
+          <span>500 ₽</span>
+          <span>1000 ₽</span>
+        </div>
+      </div>
+
+      <!-- Honkai: Star Rail -->
+      <div class="game-item" id="honkai">
+        <img src="honkai.webp" alt="Honkai: Star Rail" class="game-icon" />
+        <div class="game-prices">
+          <span>60 р</span>
+          <span>800 р</span>
+          <span>2000 р</span>
+        </div>
+      </div>
+
+      <!-- Overwatch 2 -->
+      <div class="game-item" id="overwatch2">
+        <img src="overwatch2.webp" alt="Overwatch 2" class="game-icon" />
+        <div class="game-prices">
+          <span>400 ₽</span>
+          <span>1000 ₽</span>
+          <span>2000 ₽</span>
+        </div>
+      </div>
+
+      <!-- Elder Scrolls Online -->
+      <div class="game-item" id="eso">
+        <img src="eso.webp" alt="Elder Scrolls Online" class="game-icon" />
+        <div class="game-prices">
+          <span>30 дней</span>
+          <span>90 дней</span>
+          <span>180 дней</span>
+        </div>
+      </div>
+
+      <!-- Final Fantasy XIV -->
+      <div class="game-item" id="ffxiv">
+        <img src="ffxiv.webp" alt="Final Fantasy XIV" class="game-icon" />
+        <div class="game-prices">
+          <span>30 дней</span>
+          <span>90 дней</span>
+          <span>180 дней</span>
+        </div>
+      </div>
+
+      <!-- RuneScape -->
+      <div class="game-item" id="runescape">
+        <img src="runescape.webp" alt="RuneScape" class="game-icon" />
+        <div class="game-prices">
+          <span>30 дней</span>
+          <span>90 дней</span>
+          <span>180 дней</span>
+        </div>
+      </div>
+
+      <!-- Old School RuneScape -->
+      <div class="game-item" id="osrs">
+        <img src="osrs.webp" alt="Old School RuneScape" class="game-icon" />
+        <div class="game-prices">
+          <span>30 дней</span>
+          <span>90 дней</span>
+          <span>180 дней</span>
+        </div>
+      </div>
+
+      <!-- Star Stable -->
+      <div class="game-item" id="starstable">
+        <img src="starstable.webp" alt="Star Stable" class="game-icon" />
+        <div class="game-prices">
+          <span>30 дней</span>
+          <span>90 дней</span>
+          <span>180 дней</span>
+        </div>
+      </div>
+
+      <!-- Warframe -->
+      <div class="game-item" id="warframe">
+        <img src="warframe.webp" alt="Warframe" class="game-icon" />
+        <div class="game-prices">
+          <span>170 ₽</span>
+          <span>420 ₽</span>
+          <span>850 ₽</span>
+        </div>
+      </div>
+
+      <!-- Destiny 2 -->
+      <div class="game-item" id="destiny2">
+        <img src="destiny2.webp" alt="Destiny 2" class="game-icon" />
+        <div class="game-prices">
+          <span>500 ₽</span>
+          <span>1000 ₽</span>
+          <span>2000 ₽</span>
+        </div>
+      </div>
+
+      <!-- The Sims 4 -->
+      <div class="game-item" id="sims4">
+        <img src="sims4.webp" alt="The Sims 4" class="game-icon" />
+        <div class="game-prices">
+          <span>1000 ₽</span>
+          <span>2000 ₽</span>
+          <span>Полная</span>
+        </div>
+      </div>
+
+      <!-- Clash of Clans -->
+      <div class="game-item" id="coc">
+        <img src="coc.webp" alt="Clash of Clans" class="game-icon" />
+        <div class="game-prices">
+          <span>120 ₽</span>
+          <span>300 ₽</span>
+          <span>700 ₽</span>
+        </div>
+      </div>
+
+      <!-- Mobile Legends -->
+      <div class="game-item" id="mlbb">
+        <img src="mlbb.webp" alt="Mobile Legends" class="game-icon" />
+        <div class="game-prices">
+          <span>100 ₽</span>
+          <span>250 ₽</span>
+          <span>600 ₽</span>
+        </div>
+      </div>
+
+      <!-- Call of Duty: Warzone -->
+      <div class="game-item" id="warzone">
+        <img src="warzone.webp" alt="Call of Duty: Warzone" class="game-icon" />
+        <div class="game-prices">
+          <span>400 ₽</span>
+          <span>1000 ₽</span>
+          <span>2000 ₽</span>
+        </div>
+      </div>
+
+      <!-- World of Warships -->
+      <div class="game-item" id="wowsh">
+        <img src="wowsh.webp" alt="World of Warships" class="game-icon" />
+        <div class="game-prices">
+          <span>300 ₽</span>
+          <span>800 ₽</span>
+          <span>1500 ₽</span>
+        </div>
+      </div>
+
+      <!-- World of Warplanes -->
+      <div class="game-item" id="wowp">
+        <img src="wowp.webp" alt="World of Warplanes" class="game-icon" />
+        <div class="game-prices">
+          <span>300 ₽</span>
+          <span>800 ₽</span>
+          <span>1500 ₽</span>
+        </div>
+      </div>
+
+      <!-- MapleStory -->
+      <div class="game-item" id="maplestory">
+        <img src="maplestory.webp" alt="MapleStory" class="game-icon" />
+        <div class="game-prices">
+          <span>200 ₽</span>
+          <span>500 ₽</span>
+          <span>1000 ₽</span>
+        </div>
+      </div>
+
+      <!-- Black Desert Online -->
+      <div class="game-item" id="bdo">
+        <img src="bdo.webp" alt="Black Desert Online" class="game-icon" />
+        <div class="game-prices">
+          <span>30 дней</span>
+          <span>90 дней</span>
+          <span>180 дней</span>
+        </div>
+      </div>
+
+      <!-- Lost Ark -->
+      <div class="game-item" id="lostark">
+        <img src="lostark.webp" alt="Lost Ark" class="game-icon" />
+        <div class="game-prices">
+          <span>500 ₽</span>
+          <span>1000 ₽</span>
+          <span>2000 ₽</span>
+        </div>
+      </div>
+
+      <!-- Diablo Immortal -->
+      <div class="game-item" id="diablo-immortal">
+        <img src="diablo-immortal.webp" alt="Diablo Immortal" class="game-icon" />
+        <div class="game-prices">
+          <span>300 ₽</span>
+          <span>700 ₽</span>
+          <span>1500 ₽</span>
+        </div>
+      </div>
+
+      <!-- Hearthstone -->
+      <div class="game-item" id="hearthstone">
+        <img src="hearthstone.webp" alt="Hearthstone" class="game-icon" />
+        <div class="game-prices">
+          <span>450 ₽</span>
+          <span>900 ₽</span>
+          <span>1800 ₽</span>
+        </div>
+      </div>
+
+      <!-- Rocket League -->
+      <div class="game-item" id="rocketleague">
+        <img src="rocketleague.webp" alt="Rocket League" class="game-icon" />
+        <div class="game-prices">
+          <span>200 ₽</span>
+          <span>500 ₽</span>
+          <span>1000 ₽</span>
+        </div>
+      </div>
+
+      <!-- Fall Guys -->
+      <div class="game-item" id="fallguys">
+        <img src="fallguys.webp" alt="Fall Guys" class="game-icon" />
+        <div class="game-prices">
+          <span>400 ₽</span>
+          <span>800 ₽</span>
+          <span>1600 ₽</span>
+        </div>
+      </div>
+
+      <!-- Sims FreePlay -->
+      <div class="game-item" id="sims-freeplay">
+        <img src="sims-freeplay.webp" alt="Sims FreePlay" class="game-icon" />
+        <div class="game-prices">
+          <span>120 ₽</span>
+          <span>300 ₽</span>
+          <span>700 ₽</span>
+        </div>
+      </div>
+
+      <!-- Stardew Valley -->
+      <div class="game-item" id="stardew">
+        <img src="stardew.webp" alt="Stardew Valley" class="game-icon" />
+        <div class="game-prices">
+          <span>500 ₽</span>
+          <span>1000 ₽</span>
+          <span>Полная</span>
+        </div>
+      </div>
+
+      <!-- Dead by Daylight -->
+      <div class="game-item" id="dbd">
+        <img src="dbd.webp" alt="Dead by Daylight" class="game-icon" />
+        <div class="game-prices">
+          <span>300 ₽</span>
+          <span>700 ₽</span>
+          <span>1500 ₽</span>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <p>© 2025 MixGame. Информационный ресурс.</p>
+  </footer>
+</body>
+</html>
